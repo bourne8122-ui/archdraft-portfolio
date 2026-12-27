@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Drafting &amp; 3D Visualization | AutoCAD, SketchUp &amp; AI Rendering</title>
+  <meta name="description" content="Fast, accurate AutoCAD 2D floor plan redraws, SketchUp 3D modeling, and rapid AI-assisted interior concept visualization for architects, realtors, and homeowners." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">ARCH<span>DRAFT</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="btn btn-sm">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 首屏英雄区 -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Available Now &bull; Fast 24–48h Turnaround</span>
+        <h1>Precision AutoCAD, SketchUp &amp; Rapid AI Interior Visualization</h1>
+        <p class="hero-sub">
+          Helping interior designers, real estate agents, and homeowners turn rough sketches into clean 2D CAD plans, accurate SketchUp 3D models, and photorealistic concept visuals—at freelancer-friendly rates.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a Project</a>
+          <a href="#portfolio" class="btn btn-outline">View Work Samples</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>Imperial &amp; Metric</strong><span>ft/in &amp; mm supported</span></div>
+          <div><strong>24–48 Hours</strong><span>Fast delivery</span></div>
+          <div><strong>50% Deposit</strong><span>Safe milestone billing</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="spec-box">
+          <h3>Core Software Stack</h3>
+          <ul>
+            <li><span>2D Drafting</span><strong>AutoCAD (.DWG / .PDF)</strong></li>
+            <li><span>3D Modeling</span><strong>SketchUp (.SKP)</strong></li>
+            <li><span>Concept Render</span><strong>SU + AI Visualization</strong></li>
+            <li><span>Workflow</span><strong>Clean Layers &amp; Scale</strong></li>
+          </ul>
+          <p class="spec-note">Sample visuals are located in <code>/assets</code>. You can replace them anytime with your latest client projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心服务区 -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Three Focused Services</h2>
+        <p>Clear deliverables, predictable pricing, and zero agency overhead.</p>
+      </div>
+      <div class="cards-3">
+        <article class="card">
+          <div class="card-tag">01 / 2D CAD</div>
+          <h3>Floor Plan Redraw</h3>
+          <p>Convert hand-drawn sketches, blurry real estate PDFs, or Matterport snapshots into crisp, scaled AutoCAD drawings with furniture layouts and dimensions.</p>
+          <ul class="check-list">
+            <li>Scaled DWG + Print-ready PDF</li>
+            <li>Imperial (ft/in) or Metric (mm/m)</li>
+            <li>Optional colored marketing plan</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-tag">02 / 3D MODEL</div>
+          <h3>SketchUp 3D Modeling</h3>
+          <p>Clean, organized SketchUp models built from your 2D plans or reference photos—ready for client walkthroughs, millwork checks, or rendering.</p>
+          <ul class="check-list">
+            <li>Grouped &amp; layered .SKP geometry</li>
+            <li>Accurate wall, window &amp; cabinet sizing</li>
+            <li>Multiple camera scene views included</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-tag">03 / CONCEPT AI</div>
+          <h3>SU + AI Concept Visuals</h3>
+          <p>Combine exact SketchUp spatial geometry with AI-assisted rendering to explore 2–3 interior styles in hours instead of waiting days for traditional renders.</p>
+          <ul class="check-list">
+            <li>True-to-scale room perspective</li>
+            <li>Multiple material &amp; lighting options</li>
+            <li>Ideal for quick client approvals</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品集与 Before/After 对比区 -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Selected Work &amp; Transformations</h2>
+        <p>Drag the slider below to compare a rough input sketch with the final deliverable.</p>
+      </div>
+
+      <!-- 交互式 Before/After 对比滑块 -->
+      <div class="compare-wrapper">
+        <div class="compare-box" id="compareBox">
+          <div class="compare-layer compare-after">
+            <img src="assets/after-demo.png" alt="Clean Scaled CAD and AI Render" class="compare-img" />
+            <span class="compare-label label-after">AFTER: CAD &amp; Render</span>
+          </div>
+          <div class="compare-layer compare-before" id="beforeLayer">
+            <img src="assets/before-demo.png" alt="Rough Hand Sketch Input" class="compare-img" />
+            <span class="compare-label label-before">BEFORE: Hand Sketch</span>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="compare-slider" id="compareSlider" aria-label="Before and after comparison slider" />
+          <div class="compare-divider" id="compareDivider"></div>
+        </div>
+      </div>
+
+      <!-- 作品卡片网格 -->
+      <div class="portfolio-grid">
+        <div class="work-item">
+          <div class="work-thumb">
+            <img src="assets/work-1.png" alt="2D AutoCAD Floor Plan Redraw" />
+          </div>
+          <div class="work-info">
+            <h4>2-Bedroom Apartment Redraw</h4>
+            <p>Hand sketch to scaled AutoCAD + marketing PDF in 12 hours.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <div class="work-thumb">
+            <img src="assets/work-2.png" alt="SketchUp 3D Kitchen Model" />
+          </div>
+          <div class="work-info">
+            <h4>Custom Cabinetry 3D Model</h4>
+            <p>Detailed .SKP model with appliance clearances and elevations.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <div class="work-thumb">
+            <img src="assets/work-3.png" alt="SU + AI Living Room Concept" />
+          </div>
+          <div class="work-info">
+            <h4>Warm Minimalist Concept</h4>
+            <p>SketchUp white model transformed into 3 lighting variations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 透明报价区 -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Simple Starting Rates (USD)</h2>
+        <p>Final quote depends on square footage and level of detail. Send your files for an exact price in 1 hour.</p>
+      </div>
+      <div class="cards-3">
+        <div class="price-card">
+          <h3>2D CAD Redraw</h3>
+          <div class="price">From <span>$20</span> / plan</div>
+          <ul>
+            <li>Up to 1,000 sq ft (90 sqm)</li>
+            <li>DWG + High-res PDF</li>
+            <li>2 free minor revisions</li>
+            <li>Delivery: 24 hours</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline full">Order 2D Plan</a>
+        </div>
+        <div class="price-card featured">
+          <div class="pop-tag">Most Popular</div>
+          <h3>SketchUp 3D Model</h3>
+          <div class="price">From <span>$45</span> / room</div>
+          <ul>
+            <li>Walls, doors, windows &amp; built-ins</li>
+            <li>Clean .SKP source file</li>
+            <li>3–5 camera views (JPG)</li>
+            <li>Delivery: 24–48 hours</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary full">Order 3D Model</a>
+        </div>
+        <div class="price-card">
+          <h3>SU + AI Concept</h3>
+          <div class="price">From <span>$60</span> / space</div>
+          <ul>
+            <li>Accurate SU perspective base</li>
+            <li>2 distinct style directions</li>
+            <li>4 high-res concept images</li>
+            <li>Delivery: 48 hours</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline full">Order Concept</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作流程区 -->
+  <section id="process" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>How We Work Together</h2>
+      </div>
+      <div class="steps-4">
+        <div class="step"><span>1</span><h4>Send Files</h4><p>Share your sketch, PDF, dimensions, and preferred unit (ft/in or mm).</p></div>
+        <div class="step"><span>2</span><h4>Quote &amp; 50% Deposit</h4><p>Confirm scope, deadline, and pay 50% via PayPal Invoice or Fiverr.</p></div>
+        <div class="step"><span>3</span><h4>Draft &amp; Review</h4><p>Receive watermarked preview images to check layout and details.</p></div>
+        <div class="step"><span>4</span><h4>Final Delivery</h4><p>Pay remaining 50% and receive clean DWG, SKP, PDF, and HD images.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与接单入口 -->
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <div>
+        <h2>Ready to Start Your Project?</h2>
+        <p>Send your rough sketch or CAD file and I will reply with a fixed quote and turnaround time.</p>
+        <div class="contact-links">
+          <!-- 请替换为你的真实邮箱、Fiverr 和 Reddit 主页链接 -->
+          <a href="mailto:bourne8122@gmail.com?subject=CAD%20%2F%20SketchUp%20Project%20Inquiry" class="btn btn-primary">Email Me Directly</a>
+          <a href="https://www.fiverr.com/" target="_blank" rel="noopener" class="btn btn-outline">Hire via Fiverr</a>
+        </div>
+      </div>
+      <div class="faq-mini">
+        <h4>Quick FAQ</h4>
+        <p><strong>What units do you support?</strong> Both US Imperial (ft/in) and Metric (mm/m).</p>
+        <p><strong>What payment methods?</strong> PayPal Invoice (50% upfront / 50% on completion) or Fiverr Escrow.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ARCHDRAFT Studio. Remote AutoCAD, SketchUp &amp; AI Visualization Services.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
